@@ -7,6 +7,11 @@ Implémenter le jeu du [cadavre exquis](https://fr.wikipedia.org/wiki/Cadavre_ex
  * une liste de joueurs
  * le nombre de tour par joueur
  * le nombre de mots apparents à chaque tour*
- * (le temps de timeout, au bout duquel le bot passe le tour d'un joueur s'il ne participe pas)
-3. Le bot contacte chaque joueurs pour les informer qu'ils sont dans le jeu
-4. 
+ * (le temps de timeout, au bout duquel le bot passe le tour d'un joueur s'il ne participe pas) ?
+3. Le bot contacte chaque joueur pour l'informer qu'il est dans le jeu
+4. (Le joueur peut refuser de faire partie du jeu) ?
+4. Le bot demande aux joueurs de compléter l'histoire chacun leur tour. A chaque tour, il répète :
+  * montrer au joueur courant les qlqs derniers mots de l'histoire (selon la configuration de la partie)
+  * ajouter les mots entrés par le joueur dans l'histoire
+  * passer au joueur suivant
+5. Le bot montre l'histoire finie à tous les joueurs
